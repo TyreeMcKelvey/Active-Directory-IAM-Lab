@@ -73,6 +73,10 @@ The objective was to strengthen my practical IAM skills while transitioning from
 - Created Organizational Units for Finance, IT, HR, Disabled Users, and Service Accounts.
 
 
+**Lab Evidence :**
+[View Session 1 Screenshot](Screenshots/Session1/OU-Structure-01.png)
+
+
 
 ## Session 2: User Provisioning
 
