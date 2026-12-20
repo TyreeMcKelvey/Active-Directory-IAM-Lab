@@ -156,6 +156,12 @@ Scenario: John Smith transfers from Finance to IT.
 
 - Verified the updated group memberships.
 
+**Lab Evidence**
+
+- [View Mover OU Transfer](Screenshots/Session5/Mover-OU-transfer-01.png)
+- [View Mover Group Change](Screenshots/Session5/Mover-group-Change-01.png)
+- [View Mover Verfication](Screenshots/Session5/Mover-Verfication-01.png)
+
 
 
 ## Session 6: Leaver Process
