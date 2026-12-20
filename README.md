@@ -90,6 +90,12 @@ The objective was to strengthen my practical IAM skills while transitioning from
 
 - Added John Smith to GG-Finance.
 
+**Lab Evidence**
+
+**Lab Evidence:**
+[View User Creation Screenshot](Screenshots/Session2/User-Creation-01.png)
+[View Group Membership Screenshot](Screenshots/Session2/Group-Membership-01.png) 
+
 
 
 ## Session 3: Department-Based Access Management
