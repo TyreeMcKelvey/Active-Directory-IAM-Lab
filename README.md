@@ -135,7 +135,7 @@ Scenario: A new employee joins Finance.
 
 **Lab Evidence:**
 - [View Joiner User Creation](Screenshots/Session4/Joiner-User-Creation-01.png)
-- [View Joiner Group Assignment](Screenshots/Session4/Joiner-Group-Assignment-01.png)
+- [View Joiner Group Assignment](Screenshots/Session4/Joiner-Group-Assingment-01.png)
 - [View Joiner Verification](Screenshots/Session4/Joiner-Verification-01.png)
 
 
