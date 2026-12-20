@@ -75,7 +75,7 @@ The objective was to strengthen my practical IAM skills while transitioning from
 
 **Lab Evidence :**
 
-[View Session 1 Screenshot](Screenshots/Session1/OU-Structure-01.png)
+- [View Session 1 Screenshot](Screenshots/Session1/OU-Structure-01.png)
 
 
 
