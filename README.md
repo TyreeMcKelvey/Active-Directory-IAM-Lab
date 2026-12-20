@@ -185,8 +185,8 @@ Scenario: John Smith leaves the organization.
 - [View Account Disabled](Screenshots/Session6/Leaver-Acccount-Disabled-01.png)
 - [View Access Removal](Screenshots/Session6/Leaver-Access-Removal-01.png)
 - [View Disabled Users OU](Screenshots/Session6/Leaver-OU-Move-01.png)
-- [View Leaver Verification 1](Screenshots/Session6/Leaver-Verification-01.png)
-- [View Leaver Verfication 2](Screenshots/Session6/Leaver-Verification-02.png)
+- [View Leaver Verification 1](Screenshots/Session6/Leaver-Verfication-01.png)
+- [View Leaver Verfication 2](Screenshots/Session6/Leaver-Verfication-02.png)
 
 
 
