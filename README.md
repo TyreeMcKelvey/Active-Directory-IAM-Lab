@@ -160,7 +160,7 @@ Scenario: John Smith transfers from Finance to IT.
 
 - [View Mover OU Transfer](Screenshots/Session5/Mover-OU-transfer-01.png)
 - [View Mover Group Change](Screenshots/Session5/Mover-group-Change-01.png)
-- [View Mover Verfication](Screenshots/Session5/Mover-Verification-01.png)
+- [View Mover Verification](Screenshots/Session5/Mover-Verification-01.png)
 
 
 
