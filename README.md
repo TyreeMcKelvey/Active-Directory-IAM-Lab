@@ -90,11 +90,9 @@ The objective was to strengthen my practical IAM skills while transitioning from
 
 - Added John Smith to GG-Finance.
 
-**Lab Evidence**
-
 **Lab Evidence:**
-[View User Creation Screenshot](Screenshots/Session2/User-Creation-01.png)
-[View Group Membership Screenshot](Screenshots/Session2/Group-Membership-01.png) 
+- [View User Creation Screenshot](Screenshots/Session2/User-Creation-01.png)
+- [View Group Membership Screenshot](Screenshots/Session2/Group-Membership-01.png) 
 
 
 
@@ -110,6 +108,10 @@ The objective was to strengthen my practical IAM skills while transitioning from
 
 - Assigned users to their respective departmental groups.
 
+- [View HR User Creation](Screenshots/Session3/HR-User-Creation-01.png)
+- [View HR Group Membership](Screenshots/Session3/HR-Group-Memberships-01.png)
+- [View IT User Creation](Screenshots/Session3/IT-User-Creation-01.png)
+- [View IT Group Membership](Screenshots/Session3/IT-Group-Membership-01.png)
 
 
 ## Session 4: Joiner Process
