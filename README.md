@@ -74,6 +74,7 @@ The objective was to strengthen my practical IAM skills while transitioning from
 
 
 **Lab Evidence :**
+
 [View Session 1 Screenshot](Screenshots/Session1/OU-Structure-01.png)
 
 
@@ -108,6 +109,8 @@ The objective was to strengthen my practical IAM skills while transitioning from
 
 - Assigned users to their respective departmental groups.
 
+**Lab Evidence**
+
 - [View HR User Creation](Screenshots/Session3/HR-User-Creation-01.png)
 - [View HR Group Membership](Screenshots/Session3/HR-Group-Memberships-01.png)
 - [View IT User Creation](Screenshots/Session3/IT-User-Creation-01.png)
@@ -129,6 +132,11 @@ Scenario: A new employee joins Finance.
 - Assigned GG-Finance membership.
 
 - Verified group membership.
+
+**Lab Evidence:**
+- [View Joiner User Creation](Screenshots/Session4/Joiner-User-Creation-01.png)
+- [View Joiner Group Assignment](Screenshots/Session4/Joiner-Group-Assignment-01.png)
+- [View Joiner Verification](Screenshots/Session4/Joiner-Verification-01.png)
 
 
 
